@@ -1,58 +1,111 @@
 {
-    
-    // use Mocha as the base
-    "workbench.colorTheme": "Catppuccin Mocha",
-    // pink as the accent color
-    "catppuccin.accentColor": "pink",
-    // make Mocha specifically very dark
-    // (this preserves other flavors!)
-    "catppuccin.colorOverrides": {
-      "mocha": {
-        "base": "#000000",
-        "mantle": "#010101",
-        "crust": "#020202",
-      },
+  // use Mocha as the base
+  "workbench.colorTheme": "Catppuccin Macchiato",
+  // pink as the accent color
+  "catppuccin.accentColor": "pink",
+  // make Mocha specifically very dark
+  // (this preserves other flavors!)
+  // "catppuccin.colorOverrides": {
+  //   "mocha": {
+  //     "base": "#000000",
+  //     "mantle": "#010101",
+  //     "crust": "#020202",
+  //   },
+  // },
+  // use your accent (pink) on the statusBar as well
+  "catppuccin.customUIColors": {
+    "mocha": {
+      "statusBar.foreground": "accent",
     },
-    // use your accent (pink) on the statusBar as well
-    "catppuccin.customUIColors": {
-      "mocha": {
-        "statusBar.foreground": "accent",
-      },
-    },
+  },
 
-    "explorer.confirmDragAndDrop": false,
-    
-    // VS VIM
-    "vim.leader": "<space>",
-    "vim.hlsearch": true,
-    "vim.useSystemClipboard": true,
-    "vim.smartRelativeLine": true,
-    "vim.insertModeKeyBindings": [
-        {
-            "before": ["j", "k"],
-            "after": ["<Esc>"]
-        }
-    ],
-    "vim.normalModeKeyBindingsNonRecursive": [
+  "explorer.confirmDragAndDrop": false,
+  "markdown.preview.fontFamily": "CaskaydiaCove Nerd Font",
+  // VS VIM
+  "vim.leader": "<space>",
+  "vim.hlsearch": true,
+  "vim.useSystemClipboard": true,
+  "vim.smartRelativeLine": true,
+  "vim.insertModeKeyBindings": [
+      {
+          "before": ["j", "k"],
+          "after": ["<Esc>"]
+      }
+      // {
+      //     "before": ["c", "a"],
+      //     "commands": ["editor.action.inlineSuggest.commit"]
+      // },
+      // {
+      //   "before": ["c", "i"],
+      //   "commands": ["editor.action.inlineSuggest.hide"]
+      // },
+      // {
+      //   "before": ["c", "n"],
+      //   "commands": ["editor.action.inlineSuggest.showNext"]
+      // },
+      // {
+      //   "before": ["c", "p"],
+      //   "commands": ["editor.action.inlineSuggest.showPrevious"]
+      // }
+  ],
+  "vim.visualModeKeyBindings": [
+      {
+          "before": ["j", "k"],
+          "after": ["<Esc>"]
+      }
+  ],
+  "vim.normalModeKeyBindingsNonRecursive": [
     {
       "before": ["<leader>", "e"],
       "commands": ["workbench.action.toggleSidebarVisibility"]
     },
     {
-      "before": ["<leader>", "f", "f"],
-      "commands": ["workbench.action.goToFile"]
+      "before": ["<leader>", "f"],
+      "commands": ["workbench.action.quickOpen"]
+    },
+    {
+      "before": ["<leader>", "t"],
+      "commands": ["workbench.action.tasks.runTask"]
     },
     {
       "before": ["<leader>", "/"],
-      "commands": [""]
+      "commands": ["workbench.action.findInFiles"]
     },
     {
-      "before": ["<leader>", "n", "n"],
+      "before": ["<leader>", "n"],
       "commands": ["workbench.action.nextEditor"]
     },
     {
       "before": ["<leader>", "p", "p"],
       "commands": ["workbench.action.previousEditor"]
+    },
+    {
+      "before": ["<leader>", "1"],
+      "commands": ["workbench.action.openEditorAtIndex1"]
+    },
+    {
+      "before": ["<leader>", "2"],
+      "commands": ["workbench.action.openEditorAtIndex2"]
+    },
+    {
+      "before": ["<leader>", "3"],
+      "commands": ["workbench.action.openEditorAtIndex3"]
+    },
+    {
+      "before": ["<leader>", "4"],
+      "commands": ["workbench.action.openEditorAtIndex4"]
+    },
+    {
+      "before": ["<leader>", "5"],
+      "commands": ["workbench.action.openEditorAtIndex5"]
+    },
+    {
+      "before": ["<leader>", "6"],
+      "commands": ["workbench.action.openEditorAtIndex6"]
+    },
+    {
+      "before": ["<leader>", "f", "d"],
+      "commands": ["editor.action.format"]
     },
     {
       "before": ["C-h"],
@@ -79,4 +132,179 @@
       "commands": ["extension.fuzzySearch"]
     }
   ],
+	"workbench.startupEditor": "none",
+    "editor.rulers": [ 88 ],
+    "cSpell.language": "en,en-GB",
+
+    "python.formatting.provider": "black",
+
+    "python.linting.pydocstyleEnabled": true,
+
+    "python.linting.pylintEnabled": true,
+
+    "python.linting.pylintUseMinimalCheckers": false,
+
+    "[python]": {
+
+        "editor.rulers": [88],
+
+        "editor.formatOnSave": false,
+
+        "editor.codeActionsOnSave": {
+            "source.organizeImports": "never"
+        },
+        "editor.formatOnType": true,
+
+
+    },
+
+    "workbench.editorAssociations": {
+        "*.ipynb": "jupyter.notebook.ipynb"
+    },
+    "jenkins.pipeline.linter.connector.token": "112c2e8588ac5055772c460f179b756f2b",
+    "jenkins.pipeline.linter.connector.url": "https://mon-jenkins.hme.com/pipeline-model-converter/validate",
+    "jenkins.pipeline.linter.connector.user": "jmasters",
+    "jenkins-jack.jenkins.connections": [
+        {
+            "name": "mon-jenkins",
+            "uri": "https://mon-jenkins.hme.com/",
+            "username": "jmasters",
+            "crumbIssuer": true,
+            "active": false
+        },
+        {
+            "name": "cccambjenkins",
+            "uri": "http://cccambjenkins:8080",
+            "username": "jmasters",
+            "crumbIssuer": true,
+            "active": false
+        },
+    ],
+    "jenkins-jack.pipeline.tree.items": [
+        {
+            "hostId": "mon-jenkins",
+            "jobName": "Eclipse HX - Build and Smoke",
+            "filepath": "d:/code/common.hg/jenkins/HX/Jenkinsfile"
+        },
+        {
+            "hostId": "mon-jenkins",
+            "jobName": "groovy_tp_test",
+            "filepath": "d:/test_scripts/Target_Process_API_checker.groovy"
+        },
+        {
+            "hostId": "mon-jenkins",
+            "jobName": "Test-TP-HX-with-IPA",
+            "filepath": "d:\\code\\common.hg\\jenkins\\HX\\Jenkinsfile"
+        },
+        {
+            "hostId": "cccambjenkins",
+            "jobName": "Neptune production automation",
+            "filepath": "d:/code/cc_rapid_test/jenkins/production/Neptune production automation"
+        },
+        {
+            "hostId": "cccambjenkins",
+            "jobName": "Test Job",
+            "filepath": "/home/joe/dev/cc_rapid_test/jenkins/production/Jenkinsfile"
+        },
+    ],
+    "launch": {
+        "configurations": [
+
+        ]
+    },
+    "git.allowForcePush": true,
+    "git.confirmSync": false,
+    "diffEditor.ignoreTrimWhitespace": false,
+    "cmake.configureOnOpen": true,
+    "plantuml.fileExtensions": ".wsd,.pu,.puml,.plantuml,.iuml,.md",
+    "plantuml.server": "https://www.plantuml.com/plantuml",
+    "open-in-browser.default": "https://www.plantuml.com/plantuml",
+    "plantuml.render": "PlantUMLServer",
+    "C_Cpp.dimInactiveRegions": false,
+    "remote.SSH.remotePlatform": {
+        "10.50.17.140": "linux",
+        "caelus": "linux",
+        "island": "linux"
+    },
+    "json.schemas": [
+
+    ],
+    "hg.lineAnnotationEnabled": true,
+    "gitblame.inlineMessageFormat": "${author.name} (${time.ago}) ${commit.hash_short} ${commit.summary}",
+    "gitblame.statusBarMessageFormat": "${author.name} did it (${time.ago})",
+    "gitblame.inlineMessageEnabled": true,
+    "git.mergeEditor": true,
+    "debug.javascript.resourceRequestOptions": {},
+    "editor.fontFamily": "\"CaskaydiaCove Nerd Font\"",
+    "terminal.integrated.fontFamily": "\"CaskaydiaCove Nerd Font\"",
+    "git.repositoryScanMaxDepth": 3,
+    "cmake.showOptionsMovedNotification": false,
+    "editor.renderWhitespace": "all",
+    "diffEditor.renderSideBySide": true,
+    "editor.tabSize": 2,
+    "editor.insertSpaces": false,
+    "gitblame.commitUrl": "${tool.protocol}//${gitorigin.hostname}.com/${gitorigin.path}${tool.commitpath}${hash}",
+    "cmake.pinnedCommands": [
+        "workbench.action.tasks.configureTaskRunner",
+        "workbench.action.tasks.runTask"
+    ],
+    "git.suggestSmartCommit": false,
+    "targetIp": "10.50.17.55",  // My Arcadia
+    // "targetIp": "10.50.17.136",  // Atlas load test system
+    // "targetIp": "10.50.17.49",  // My IPA
+    // "targetIp": "10.50.16.107",  // Lever Iris panel
+    // "targetIp":"10.60.18.18",  // Nick's (RAV6) box
+    "debug.onTaskErrors": "debugAnyway",
+    "gitblame.infoMessageFormat": "${commit.hash} ${commit.summary}",
+    "[c]": {
+      "editor.defaultFormatter": "xaver.clang-format"
+    },
+    "gitlens.plusFeatures.enabled": false,
+    "gitlens.virtualRepositories.enabled": false,
+    "githubPullRequests.createOnPublishBranch": "never",
+    "githubPullRequests.pullBranch": "never",
+    "terminal.integrated.defaultProfile.windows": "Windows PowerShell",
+    // Had to comment this out to avoid conflict with MMID prettier rules
+    // "[json]": {
+      // "editor.defaultFormatter": "vscode.json-language-features"
+    // },
+    "makefile.configureOnOpen": true,
+    "github.copilot.nextEditSuggestions.fixes": false,
+    "gitlens.advanced.blame.sizeThresholdAfterEdit": 3000,
+    "gitlens.currentLine.pullRequests.enabled": false,
+    "gitlens.statusBar.enabled": false,
+    "gitlens.statusBar.pullRequests.enabled": false,
+    "github.copilot.chat.agent.autoFix": false,
+    "github.copilot.chat.agent.runTasks": false,
+    "github.copilot.editor.enableCodeActions": false,
+    "github.copilot.renameSuggestions.triggerAutomatically": false,
+    "git.autorefresh": false,
+    "cSpell.userWords": [
+      "beltpack",
+      "bitfield",
+      "clearcom",
+      "devenv",
+      "FSII",
+      "MMID",
+      "Sitara"
+    ],
+    "git.replaceTagsWhenPull": true,
+    "git.decorations.enabled": false,
+    "scm.repositories.selectionMode": "single",
+    "go.alternateTools": {},
+    "go.diagnostic.vulncheck": "Imports",
+    "remote.autoForwardPortsSource": "hybrid",
+    "chat.viewSessions.orientation": "stacked",
+    "breadcrumbs.enabled": false,
+    "chat.tools.global.autoApprove": false,
+    "chat.tools.terminal.enableAutoApprove": true,
+    "chat.tools.terminal.autoApprove": {
+        "/^git status$/": true,
+        "/^git diff --stat$/": true,
+        "rg": true,
+        "rm": false,
+        "sudo": false,
+        "ssh": false,
+        "scp": false
+    }
 }
