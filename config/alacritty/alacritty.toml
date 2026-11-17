@@ -9,11 +9,12 @@ style = "Regular"
 history = 50000
 
 [window]
-decorations = "none"
+decorations = "full"
+decorations_theme_variant="Dark"
 dynamic_title = false
 opacity = 0.90
 startup_mode = "Maximized"
-title = "tramline"
+title = ""
 
 [colors]
 primary = { background = "#1e1e2e" }
