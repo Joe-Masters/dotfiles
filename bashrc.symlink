@@ -101,3 +101,10 @@ export TERMINFO=/etc/terminfo
 
 # Set nvim to be default editor
 export EDITOR=/usr/bin/nvim
+
+
+# Trace32 for config card debugging with lauterbach
+
+export T32SYS=/usr/local/bin/t32
+export T32TMP=/tmp
+export T32ID=T32
