@@ -249,9 +249,9 @@
         "workbench.action.tasks.runTask"
     ],
     "git.suggestSmartCommit": false,
-    "targetIp": "10.50.17.55",  // My Arcadia
+    // "targetIp": "10.50.17.55",  // My Arcadia
     // "targetIp": "10.50.17.136",  // Atlas load test system
-    // "targetIp": "10.50.17.49",  // My IPA
+    "targetIp": "10.50.17.49",  // My IPA
     // "targetIp": "10.50.16.107",  // Lever Iris panel
     // "targetIp":"10.60.18.18",  // Nick's (RAV6) box
     "debug.onTaskErrors": "debugAnyway",
@@ -294,7 +294,6 @@
     "go.alternateTools": {},
     "go.diagnostic.vulncheck": "Imports",
     "remote.autoForwardPortsSource": "hybrid",
-    "chat.viewSessions.orientation": "stacked",
     "breadcrumbs.enabled": false,
     "chat.tools.global.autoApprove": false,
     "chat.tools.terminal.enableAutoApprove": true,
@@ -306,5 +305,6 @@
         "sudo": false,
         "ssh": false,
         "scp": false
-    }
+    },
+    "chat.viewSessions.orientation": "stacked"
 }
