@@ -35,5 +35,17 @@ setup_skills() {
     fi
 }
 
+setup_skills_router() {
+    src="${HOME}/dotfiles/copilot/skills-router.instructions.md"
+    dest="${HOME}/.copilot/copilot-instructions.md"
+    mkdir -p "${HOME}/.copilot"
+    if [ -e "${dest}" ] && [ ! -L "${dest}" ]; then
+        echo "copilot: ${dest} exists and isn't a symlink, leaving it alone"
+    else
+        ln -sfn "${src}" "${dest}"
+    fi
+}
+
 setup_ssh
 setup_skills
+setup_skills_router
