@@ -306,5 +306,8 @@
         "ssh": false,
         "scp": false
     },
-    "chat.viewSessions.orientation": "stacked"
+    "chat.viewSessions.orientation": "stacked",
+    "dotfiles.repository": "Joe-Masters/dotfiles",
+    "dotfiles.targetPath": "~/dotfiles",
+    "dotfiles.installCommand": "install/devcontainer.sh"
 }
